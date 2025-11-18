@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Masai Calculator</title>
+    <style>
+        body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f0f0;
+    margin: 0;
+}
+
+.calculator {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 10px;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 250px;
+}
+
+.display {
+    background-color: #eee;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    height: 40px;
+    margin-bottom: 10px;
+    text-align: right;
+    padding: 5px;
+    font-size: 1.5em;
+    box-sizing: border-box;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.btn {
+    padding: 15px;
+    font-size: 1em;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    background-color: #f9f9f9;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.btn:hover {
+    background-color: #e9e9e9;
+}
+
+.black-bg {
+    background-color: #000;
+    color: #fff;
+}
+
+.black-bg:hover {
+    background-color: #333;
+}
+
+.red-bg {
+    background-color: #ff0000;
+    color: #fff;
+}
+
+.red-bg:hover {
+    background-color: #cc0000;
+}
+
+    </style>
+
+<body>
+    <div class="calculator">
+        <h1> Masai calculator</h1>
+        <div class="display"></div>
+        <div class="buttons">
+            <button class="btn">7</button>
+            <button class="btn">8</button>
+            <button class="btn">9</button>
+            <button class="btn operator black-bg">+</button>
+            <button class="btn">4</button>
+            <button class="btn">5</button>
+            <button class="btn">6</button>
+            <button class="btn operator black-bg">-</button>
+            <button class="btn">1</button>
+            <button class="btn">2</button>
+            <button class="btn">3</button>
+            <button class="btn operator black-bg">*</button>
+            <button class="btn red-bg">C</button>
+            <button class="btn">0</button>
+            <button class="btn black-bg">=</button>
+            <button class="btn operator black-bg">/</button>
+        </div>
+    </div>
+    </head>
+</body>
+</html>
